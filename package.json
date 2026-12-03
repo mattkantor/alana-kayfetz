@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "rm -rf dist && mkdir dist && cp -R $(ls | grep -vxE 'dist|publii|node_modules|package.json|set-domain.sh|import.csv') dist/"
+  }
+}
