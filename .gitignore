@@ -1,3 +1,6 @@
 node_modules/
 dist/
 .DS_Store
+publii/alana-theme.zip
+publii/import/kit_broadcasts.json
+__pycache__/

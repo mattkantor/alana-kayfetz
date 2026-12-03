@@ -1,0 +1,26 @@
+{{> head}}
+<section class="sec">
+  <div class="wrap">
+    <p class="sec-label">The blog</p>
+    <h2>Notes from <em>Alana.</em></h2>
+    <div class="post-list">
+      {{#each posts}}
+      <a class="bcard" href="{{url}}">
+        {{#featuredImage}}{{#if url}}<img src="{{url}}" alt="{{alt}}" {{ lazyload "lazy" }}>{{/if}}{{/featuredImage}}
+        <p class="post-date">{{date createdAt "MMMM D, YYYY"}}</p>
+        <h3>{{title}}</h3>
+        <p>{{{excerpt}}}</p>
+      </a>
+      {{else}}
+      <p class="sec-intro">First post coming soon.</p>
+      {{/each}}
+    </div>
+    {{#if @pagination}}
+    <p class="post-pager">
+      {{#if @pagination.previousPage}}<a class="btn btn-ghost" href="{{@pagination.previousPageUrl}}">← Newer</a>{{/if}}
+      {{#if @pagination.nextPage}}<a class="btn btn-ghost" href="{{@pagination.nextPageUrl}}">Older →</a>{{/if}}
+    </p>
+    {{/if}}
+  </div>
+</section>
+{{> end}}

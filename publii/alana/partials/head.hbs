@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ @website.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{#if title}}{{title}}{{else}}{{@website.name}}{{/if}}</title>
+{{metaDescription}}
+{{metaRobots}}
+{{{publiiHead}}}
+{{canonicalLink}}
+{{feedLink}}
+{{socialMetaTags}}
+{{jsonLD}}
+<link rel="icon" href="https://alanakayfetz.com/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://alanakayfetz.com/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,400..700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{css "style.css"}}">
+<script src="https://f.convertkit.com/ckjs/ck.5.js" defer></script>
+{{> tracking}}
+{{{@headCustomCode}}}
+</head>
+<body>
+{{{@bodyCustomCode}}}
+{{> nav}}

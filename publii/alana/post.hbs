@@ -1,0 +1,13 @@
+{{> head}}
+{{#post}}
+<article class="res-hero post">
+  <div class="wrap">
+    <a href="{{@website.url}}" class="back">← All posts</a>
+    <p class="post-date"><time datetime="{{date createdAt "YYYY-MM-DD"}}">{{date createdAt "MMMM D, YYYY"}}</time></p>
+    <h1>{{title}}</h1>
+    {{#featuredImage}}{{#if url}}<img class="post-cover" src="{{url}}" alt="{{alt}}" {{ lazyload "eager" }}>{{/if}}{{/featuredImage}}
+    <div class="post-body">{{{text}}}</div>
+  </div>
+</article>
+{{/post}}
+{{> end}}

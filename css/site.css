@@ -338,3 +338,4 @@
   .post-body img{max-width:100%;border-radius:14px}
   .post-body ul,.post-body ol{padding-left:1.4em}
   .post-body blockquote{font-family:'Fraunces',serif;font-style:italic;font-size:1.3rem;border-left:4px solid var(--pink);padding-left:22px}
+  .post-pager{display:flex;gap:14px;justify-content:center;margin-top:44px}
